@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to convert a bank statement: PDF, CSV, Excel, QuickBooks, OFX explained</title>
+<meta name="description" content="A plain-English guide to converting a bank statement from one file type to another — PDF to CSV, PDF to Excel, CSV to QuickBooks, OFX and QIF — and which format your software actually needs.">
+<link rel="canonical" href="https://ajimoti.github.io/convert-bank-statement-formats/">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; max-width: 820px; margin: 0 auto; padding: 2rem 1.2rem 4rem; color: #1a1a1a; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e8e8e8; background: #141414; } th { background: #222 !important; } tr:nth-child(even) td { background: #1c1c1c !important; } code { background: #262626 !important; } a { color: #6fb0ff; } .cta,.note{ background:#1b1f28 !important; } }
+  h1 { font-size: 1.95rem; line-height: 1.25; margin-bottom: .3rem; }
+  h2 { margin-top: 2.4rem; font-size: 1.3rem; border-bottom: 1px solid #8883; padding-bottom: .3rem; }
+  h3 { margin-top: 1.6rem; font-size: 1.08rem; }
+  p.lead { font-size: 1.12rem; color: #555; }
+  @media (prefers-color-scheme: dark){ p.lead{ color:#aaa; } }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { text-align: left; padding: .55rem .7rem; border-bottom: 1px solid #8883; vertical-align: top; }
+  th { background: #f3f3f3; font-weight: 600; }
+  tr:nth-child(even) td { background: #fafafa; }
+  code { background: #f0f0f0; padding: .1rem .35rem; border-radius: 4px; font-size: .9em; }
+  .note { background: #fff7e6; border-left: 3px solid #e0a800; padding: .8rem 1rem; border-radius: 6px; margin: 1.2rem 0; }
+  .cta { margin-top: 2.5rem; padding: 1.2rem 1.4rem; border: 1px solid #8884; border-radius: 10px; background: #f7f9fc; }
+  footer { margin-top: 3rem; font-size: .85rem; color: #888; border-top: 1px solid #8883; padding-top: 1rem; }
+  a { color: #1a5fd4; }
+  ul li, ol li { margin: .3rem 0; }
+</style>
+</head>
+<body>
+
+<h1>How to convert a bank statement from one format to another</h1>
+<p class="lead">You have a bank statement in one file type, and the software you're using wants a different one. This is a plain-English guide to what the formats are, which one you actually need, and how to get from one to the other — without needing to be technical.</p>
+
+<h2>First: which format do you actually need?</h2>
+<p>Don't convert blindly. Check what your software accepts first, then convert to that. Here are the common ones:</p>
+<table>
+  <thead><tr><th>If you're using…</th><th>It usually wants…</th></tr></thead>
+  <tbody>
+    <tr><td>Excel or Google Sheets</td><td>CSV or XLSX</td></tr>
+    <tr><td>QuickBooks (Online or Desktop)</td><td>CSV, or QBO ("Web Connect")</td></tr>
+    <tr><td>Xero</td><td>CSV, or OFX/QIF</td></tr>
+    <tr><td>Wave / FreshBooks</td><td>CSV</td></tr>
+    <tr><td>A budgeting app (YNAB, etc.)</td><td>CSV, sometimes OFX/QFX</td></tr>
+    <tr><td>Your accountant</td><td>Almost always CSV or Excel — ask them</td></tr>
+  </tbody>
+</table>
+<p>Notice CSV shows up almost everywhere. If you're not sure, <strong>CSV is the safest target</strong> — nearly every program can read it.</p>
+
+<h2>The file types, in plain English</h2>
+<h3>PDF</h3>
+<p>What your bank gives you. It's designed to look like a printed page, not to be edited. This is why you can't just "open it in Excel" — a PDF has no real columns underneath, only text placed on a page. Getting data out of a PDF is the step most people get stuck on (more below).</p>
+<h3>CSV</h3>
+<p>A plain spreadsheet file. Just rows of values separated by commas. Boring, but that's the point — almost every accounting tool, spreadsheet and budgeting app reads CSV. This is usually what you want.</p>
+<h3>Excel (XLSX)</h3>
+<p>A full Excel workbook. Handy if you want to sort, total and filter the data yourself. Any CSV opens straight into Excel, so CSV and XLSX are close cousins.</p>
+<h3>OFX and QFX</h3>
+<p>Formats built for accounting software to exchange transactions. OFX is the open version; QFX is Quicken's flavour. You'd only need these if your software specifically asks for them.</p>
+<h3>QIF</h3>
+<p>An older Quicken format. Still accepted by some tools (including Xero) when OFX isn't available.</p>
+<h3>QBO</h3>
+<p>QuickBooks' own "Web Connect" import file. Useful if you want transactions to flow into QuickBooks the same way a bank feed would.</p>
+
+<h2>How to actually convert it</h2>
+
+<h3>From CSV to Excel</h3>
+<p>The easy one. Just open the CSV in Excel or Google Sheets — it's already a spreadsheet. Save As → Excel Workbook if you want an .xlsx.</p>
+
+<h3>From PDF to CSV or Excel</h3>
+<p>This is the hard direction, because a PDF isn't a spreadsheet underneath. Your options, easiest first:</p>
+<ul>
+  <li><strong>If you can highlight the text</strong> in the PDF with your mouse, the statement has real text and can be converted fairly reliably.</li>
+  <li><strong>If it's a scan or a photo</strong> (you can't select the text), it's just an image — a plain converter will produce a mess, and you need a tool that can "read" images first.</li>
+  <li>Copy-pasting into a spreadsheet by hand works for one short statement but falls apart fast over a year of pages.</li>
+</ul>
+
+<h3>From CSV to QuickBooks, OFX, QIF or QBO</h3>
+<p>Once your data is in CSV, converting to QBO/OFX/QIF is a format change a dedicated tool can do in one step. Map the date, description and amount columns, pick the output, done.</p>
+
+<div class="note">
+  <strong>The one check that saves you hours:</strong> after any conversion, make sure the opening balance plus all the transactions equals the closing balance. If it doesn't add up, the conversion dropped or mangled a row — and a statement that's 99% correct is still unusable until you find the wrong line. Do this before you import anything.
+</div>
+
+<h2>What about scanned statements and photos?</h2>
+<p>If your statement is a scan or a phone photo, ordinary converters can't help — there are no letters or numbers in the file for them to read, just pixels. You need a tool that can look at the image and recognise the text (the same way you'd read it with your eyes) before it can build a spreadsheet. Not every converter does this, so check before you rely on one.</p>
+
+<div class="cta">
+  <strong>Want it done in one step, any format to any format?</strong>
+  <p style="margin:.4rem 0 0"><a href="https://statementdecoder.com">StatementDecoder</a> takes a bank statement as a PDF, CSV, Excel file or even a photo, and gives you back CSV, Excel, QuickBooks, Xero, QIF or OFX. It reads scans and photos, checks the balances add up so you can trust the numbers, and even works out who is really behind cryptic charges. No bank login, files deleted within 24 hours, free to try on your first statement.</p>
+</div>
+
+<footer>
+  <p>A plain-English reference maintained alongside <a href="https://statementdecoder.com">StatementDecoder</a>. Software names are used for identification only; this page isn't affiliated with QuickBooks, Xero, Quicken or any bank.</p>
+</footer>
+
+</body>
+</html>
